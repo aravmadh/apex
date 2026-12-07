@@ -1,0 +1,51 @@
+{
+  "workshoptitle": "Build and Enhance Vision CRM with APEXlang Skills",
+  "help": {
+    "email": ""
+  },
+  "tutorials": [
+    {
+      "title": "Introduction",
+      "filename": "../../introduction/introduction.md",
+      "description": "Build Vision CRM from requirements and schema metadata, then enhance the application with APEXlang."
+    },
+    {
+      "title": "Provision an APEX Workspace",
+      "filename": "../../../common-261/1-sign-up-apex/1-sign-up-apex.md"
+    },
+    {
+      "title": "Lab 1: Set Up the Environment",
+      "filename": "../../1-setup-environment/1-setup-environment.md",
+      "description": "Install Visual Studio Code and its extensions, then configure SQLcl."
+    },
+    {
+      "title": "Lab 2: Set Up the CRM Schema and Sample Data",
+      "filename": "../../2-setup-crm-schema/2-setup-crm-schema.md",
+      "description": "Create the CRM schema and load sample data in SQL Workshop."
+    },
+    {
+      "title": "Lab 3: Generate Vision CRM with APEXlang Skills",
+      "filename": "../../3-prepare-inputs-and-generate-metadata/3-prepare-inputs-and-generate-metadata.md",
+      "description": "Prepare the CRM inputs, install the skills, and generate the APEXlang source."
+    },
+    {
+      "title": "Lab 4: Deploy and Run Vision CRM",
+      "filename": "../../4-deploy-configure-and-customize-application/4-deploy-configure-and-customize-application.md",
+      "description": "Validate and import the APEXlang application, assign roles, and run Vision CRM."
+    },
+    {
+      "title": "Lab 5: Configure a Generative AI Service",
+      "filename": "../../../common-261/2-configure-ai-keys/2-configure-ai-keys.md",
+      "description": "Configure a Generative AI service in your APEX workspace for the CRM chat assistant.",
+      "type": {
+        "OCIGenAI" : "OCIGenAI",
+        "OpenAI" : "OpenAI"
+        }
+    },
+    {
+      "title": "Lab 6: Enhance Vision CRM with APEXlang Skills",
+      "filename": "../../5-enhance-application/5-enhance-application.md",
+      "description": "Use Oracle APEX design examples to refine Vision CRM and add new features."
+    }
+  ]
+}
